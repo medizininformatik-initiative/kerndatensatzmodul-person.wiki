@@ -43,6 +43,7 @@ Die nachfolgenden Schritte sollten eingehalten werden um ein neues Release des K
 [] Der ImplementationGuide muss in einer neuen Version exportiert werden:
   - [] Falls das Update inhaltliche Änderungen (d.h. Änderungen die auch Auswirkungen auf das ArtDecor Model haben) an den FHIR Profilen enthält ist die Versionsnummer im ImplementationGuide Editor von Simplifier unter den IG Settings anzupassen.
   - [] Der Hinweis auf der Hauptseite des ImplementationGuides, dass es sich um eine Arbeitsversion handelt ist für das Release kurzfristig zu entfernen
+  - [] Das Datum der Veröffentlichung ist im ImplementationGuide anzupassen
   - [] Export des ImplementationGuides als statisches HTML
 
 [] Der ImplementationGuide ist auf dem SharePoint der TMF als .zip unter den Kerndatensatz-Modulen abzulegen

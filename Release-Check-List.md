@@ -8,8 +8,6 @@ Die nachfolgenden Schritte sollten eingehalten werden um ein neues Release des K
    - [] Falls das Update inhaltliche Änderungen (d.h. Änderungen die auch Auswirkungen auf das ArtDecor Model haben) an den FHIR Profilen enthält ist die Minor Version der Versionsnummer zu erhöhen
    - [] Falls das Update rein technische Korrekturen an den FHIR Profilen enthält ist die Patch Version der Versionsnummer zu erhöhen
 
-[] Der letzte Commit des Release Branches ist mit einem Release Tag "vX.X.X" zu versehen, sodass das Release auf GitHub als Release geführt wird
-
 ## Dependency Checks
 
 [] Im jeweiligen Modul auf Simplifier ist zu überprüfen ob alle Dependencies in der aktuellen Version vorliegen. Es ist zu beachten, dass nicht alle Dependencies alte Versionen auf "deprecated" setzen. Die Dependencies sollten manuell nochmals überprüft werden.
@@ -27,6 +25,8 @@ Die nachfolgenden Schritte sollten eingehalten werden um ein neues Release des K
 [] Merge Release Branch in den Master Branch
 
 [] Es ist sicherzustellen, dass alle Änderungen in Simplifier synchronisiert wurden. Andernfalls ist ein Re-Import in Simplifier anzustoßen.
+
+[] Der letzte Commit des Release Branches ist mit einem Release Tag "vX.X.X" zu versehen, sodass das Release auf GitHub als Release geführt wird
 
 ## Simplifier Package Management
 

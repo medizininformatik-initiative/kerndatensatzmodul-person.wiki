@@ -120,11 +120,12 @@ Regex: `[ \r\n\t\S]+`
 
 Mögliche Umsetzung des Datenschutzkonzeptes (Beispielpostleitzahl 10117):
 
-**Variante 1**:
-Die Postleitzahl wird auf die ersten beiden Ziffern vergröbert. Prüfen mittels FHIRPath-Funktion [length()](https://hl7.org/fhirpath/N1/index.html#length-integer).
-FHIRPath: `length() = 2` 
+**Variante 1**: 
+* Die Postleitzahl wird auf die ersten beiden Ziffern vergröbert. 
+* Prüfen mittels FHIRPath-Funktion [length()](https://hl7.org/fhirpath/N1/index.html#length-integer).
+* FHIRPath: `length() = 2` 
 
 | **Variante** | **Input**     | **Output**   | **Erklärung**                                         |
 |--------------|---------------|--------------|-------------------------------------------------------|
-| **1**        | `10117`       | `10`         | Es sind genau zwei Stellenerlaubt                     |
+| **1**        | `10117`       | `10`         | Es sind genau zwei Stellen erlaubt                    |
  

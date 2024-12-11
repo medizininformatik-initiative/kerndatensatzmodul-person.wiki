@@ -96,7 +96,7 @@ Mögliche Umsetzung des Datenschutzkonzeptes (Beispieldatum 1967-05-25):
 Betrifft: \
 Ressourcentyp: [Patient](https://hl7.org/fhir/R4/patient.html) \
 Element: `Patient.gender` \
-Datentyp: [code](https://hl7.org/fhir/R4/datatypes.html#code) \
+Datentyp: [code](https://hl7.org/fhir/R4/datatypes.html#code) | [Coding](https://hl7.org/fhir/R4/datatypes.html#Coding)
 
 Folgende Codes für die Angabe des Geschlechts sind erlaubt:
 
@@ -106,7 +106,7 @@ Folgende Codes für die Angabe des Geschlechts sind erlaubt:
 | male         | Male          | http://hl7.org/fhir/administrative-gender   |
 | female       | Female        | http://hl7.org/fhir/administrative-gender   | 
 | other        | Other         | http://hl7.org/fhir/administrative-gender   | 
-| unknown      | Unknown.      | http://hl7.org/fhir/administrative-gender   | 
+| unknown      | Unknown       | http://hl7.org/fhir/administrative-gender   | 
 | D            | divers        | http://fhir.de/CodeSystem/gender-amtlich-de | 
 | X            | unbestimmt    | http://fhir.de/CodeSystem/gender-amtlich-de | 
 

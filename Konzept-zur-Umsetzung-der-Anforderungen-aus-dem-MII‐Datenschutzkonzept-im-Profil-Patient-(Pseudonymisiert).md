@@ -78,12 +78,12 @@ Mögliche Umsetzung des Datenschutzkonzeptes (Beispieldatum 1967-05-25):
 
 ### Vergleich der Varianten
 
-| **Variante** | **Input**     | **Output**   | **Erklärung**                                          | **Regex**                       |
-|--------------|---------------|--------------|-------------------------------------------------------|----------------------------------|
-| **1**        | `1967-05-25`  | `1967-04`    | Jahr bleibt, Monat auf Quartalsbeginn, Tag verworfen. | `([0-9]{4})-(01|04|07|10)`      |
-| **2**        | `1967-05-25`  | `1967-04-01` | Jahr bleibt, Monat auf Quartalsbeginn, Tag auf `01`.  | `([0-9]{4})-(01|04|07|10)-(01)` |
-| **3**        | `1967-05-25`  | `1967-04`    | Jahr bleibt, Monat auf Quartalsbeginn, Tag optional.  | `([0-9]{4})-(01|04|07|10)(-(01))?` |
-|              | `1967-05-25`  | `1967-04-01` |                                                       |                                  |
-| **4**        | `1967-05-25`  | `1967`       | Jahr bleibt, Monat und Tag optional.                 | `([0-9]{4})(-(01|04|07|10)(-01)?)?` |
-|              | `1967-05-25`  | `1967-04`    |                                                       |                                  |
-|              | `1967-05-25`  | `1967-04-01` |                                                       |                                  |
+| **Variante** | **Input**     | **Output**   | **Erklärung**                                         |
+|--------------|---------------|--------------|-------------------------------------------------------|
+| **1**        | `1967-05-25`  | `1967-04`    | Jahr bleibt, Monat auf Quartalsbeginn, Tag verworfen. | 
+| **2**        | `1967-05-25`  | `1967-04-01` | Jahr bleibt, Monat auf Quartalsbeginn, Tag auf `01`.  | 
+| **3**        | `1967-05-25`  | `1967-04`    | Jahr bleibt, Monat auf Quartalsbeginn, Tag optional.  | 
+|              | `1967-05-25`  | `1967-04-01` |                                                       | 
+| **4**        | `1967-05-25`  | `1967`       | Jahr bleibt, Monat und Tag optional.                  | 
+|              | `1967-05-25`  | `1967-04`    |                                                       | 
+|              | `1967-05-25`  | `1967-04-01` |                                                       | 

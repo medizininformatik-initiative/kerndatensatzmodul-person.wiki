@@ -1,6 +1,6 @@
 MII-Datenschutzkonzept: https://www.medizininformatik-initiative.de/sites/default/files/2022-03/MII-Datenschutzkonzept_v1.0.pdf
  
-## 5.1.1 Medizinische Daten (MDAT)
+# 5.1.1 Medizinische Daten (MDAT)
 
 Formulierung: 
 “_Aus dem Modul Person werden
@@ -8,7 +8,7 @@ allerdings das Geburtsdatum auf das Quartal und Jahr vergröbert, das Geschlecht
 (PLZ) auf die ersten beiden Ziffern vergröbert im Sinne von Klassifikatoren sowohl den IDAT als auch den
 MDAT zugeordnet._”
 
-### Geburtsdatum
+## Geburtsdatum
 
 Betrifft: \
 Ressourcentyp: [Patient](https://hl7.org/fhir/R4/patient.html) \
@@ -90,3 +90,24 @@ Mögliche Umsetzung des Datenschutzkonzeptes (Beispieldatum 1967-05-25):
 | **4**        | `1967-05-25`  | `1967`       | Jahr bleibt, Monat und Tag optional.                  | 
 |              | `1967-05-25`  | `1967-04`    |                                                       | 
 |              | `1967-05-25`  | `1967-04-01` |                                                       | 
+
+## Geschlecht
+
+Betrifft: \
+Ressourcentyp: [Patient](https://hl7.org/fhir/R4/patient.html) \
+Element: `Patient.gender` \
+Datentyp: [code](https://hl7.org/fhir/R4/datatypes.html#code) \
+
+Folgende Codes für die Angabe des Geschlechts sind erlaubt:
+
+
+| **Code**     | **Display**   | **System**   | 
+|--------------|---------------|--------------|
+| male         | Male          | http://hl7.org/fhir/administrative-gender   |
+| female       | Female        | http://hl7.org/fhir/administrative-gender   | 
+| other        | Other         | http://hl7.org/fhir/administrative-gender   | 
+| unknown      | Unknown.      | http://hl7.org/fhir/administrative-gender   | 
+| D            | divers        | http://fhir.de/CodeSystem/gender-amtlich-de | 
+| X            | unbestimmt    | http://fhir.de/CodeSystem/gender-amtlich-de | 
+
+## Postleitzahl

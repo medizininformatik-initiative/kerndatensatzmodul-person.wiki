@@ -95,7 +95,7 @@ Mögliche Umsetzung des Datenschutzkonzeptes (Beispieldatum 1967-05-25):
 
 Betrifft: \
 Ressourcentyp: [Patient](https://hl7.org/fhir/R4/patient.html) \
-Element: `Patient.gender` \
+Element: `Patient.gender` | `Patient.gender.extension('http://fhir.de/StructureDefinition/gender-amtlich-de')`
 Datentyp: [code](https://hl7.org/fhir/R4/datatypes.html#code) | [Coding](https://hl7.org/fhir/R4/datatypes.html#Coding)
 
 Folgende Codes für die Angabe des Geschlechts sind erlaubt:
@@ -111,3 +111,20 @@ Folgende Codes für die Angabe des Geschlechts sind erlaubt:
 | X            | unbestimmt    | http://fhir.de/CodeSystem/gender-amtlich-de | 
 
 ## Postleitzahl
+
+Betrifft: \
+Ressourcentyp: [Patient](https://hl7.org/fhir/R4/patient.html) \
+Element: `Patient.address.postalCode` \
+Datentyp: [string](https://hl7.org/fhir/R4/datatypes.html#string) \
+Regex: `[ \r\n\t\S]+`
+
+Mögliche Umsetzung des Datenschutzkonzeptes (Beispielpostleitzahl 10117):
+
+**Variante 1**:
+Die Postleitzahl wird auf die ersten beiden Ziffern vergröbert. Prüfen mittels FHIRPath-Funktion [length()](https://hl7.org/fhirpath/N1/index.html#length-integer).
+FHIRPath: `length() = 2` 
+
+| **Variante** | **Input**     | **Output**   | **Erklärung**                                         |
+|--------------|---------------|--------------|-------------------------------------------------------|
+| **1**        | `10117`       | `10`         | Es sind genau zwei Stellenerlaubt                     |
+ 

@@ -2,10 +2,13 @@ MII-Datenschutzkonzept: https://www.medizininformatik-initiative.de/sites/defaul
  
 ## 5.1.1 Medizinische Daten (MDAT)
 
-### Geburtsdatum
-
 Formulierung: 
-“_Aus dem Modul Person werden allerdings das Geburtsdatum auf das Quartal und Jahr vergröbert,…_”
+“_Aus dem Modul Person werden
+allerdings das Geburtsdatum auf das Quartal und Jahr vergröbert, das Geschlecht und die Postleitzahl
+(PLZ) auf die ersten beiden Ziffern vergröbert im Sinne von Klassifikatoren sowohl den IDAT als auch den
+MDAT zugeordnet._”
+
+### Geburtsdatum
 
 Betrifft: \
 Ressourcentyp: [Patient](https://hl7.org/fhir/R4/patient.html) \

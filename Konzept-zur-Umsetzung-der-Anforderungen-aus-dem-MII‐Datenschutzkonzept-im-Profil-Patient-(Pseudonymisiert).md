@@ -1,4 +1,4 @@
-# Konzept zur Umsetzung der Anforderungen aus dem [MII-Datenschutzkonzept](https://www.medizininformatik-initiative.de/sites/default/files/2022-03/MII-Datenschutzkonzept_v1.0.pdf) im Kerndatensatzmodul Person Profil Patient (Pseudonymisiert)
+MII-Datenschutzkonzept: https://www.medizininformatik-initiative.de/sites/default/files/2022-03/MII-Datenschutzkonzept_v1.0.pdf
  
 ## 5.1.1 Medizinische Daten (MDAT)
 

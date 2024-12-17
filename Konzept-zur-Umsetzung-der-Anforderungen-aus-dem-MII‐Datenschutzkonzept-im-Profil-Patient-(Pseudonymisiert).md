@@ -81,7 +81,7 @@ Mögliche Umsetzung des Datenschutzkonzeptes (Beispieldatum 1967-05-25):
 - Input: 1967-05-25 
 - Output: 1967 oder 1967-04 oder 1967-04-01
 - Regex: `^\d{4}(-(01|04|07|10)(-01)?)?$`
-- FHIRPath: `toString().matches('^\\d{4}(-(01|04|07|10)(-01)?)?$')
+- FHIRPath: `toString().matches('^\\d{4}(-(01|04|07|10)(-01)?)?$')`
 
 ### Vergleich der Varianten
 
